@@ -474,6 +474,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 185388243}
     m_Modifications:
+    - target: {fileID: 2753131482711245257, guid: 18d044b276b557046b9ddc3cf3667c60, type: 3}
+      propertyPath: bounceEffectPrefab
+      value: 
+      objectReference: {fileID: 1136414568888676504, guid: 90a67764c77f5b043b402792d8f6993d, type: 3}
     - target: {fileID: 3895735929955098616, guid: 18d044b276b557046b9ddc3cf3667c60, type: 3}
       propertyPath: m_LocalPosition.x
       value: 8.252005
@@ -531,6 +535,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 185388243}
     m_Modifications:
+    - target: {fileID: 2753131482711245257, guid: 18d044b276b557046b9ddc3cf3667c60, type: 3}
+      propertyPath: bounceEffectPrefab
+      value: 
+      objectReference: {fileID: 1136414568888676504, guid: 90a67764c77f5b043b402792d8f6993d, type: 3}
     - target: {fileID: 3895735929955098616, guid: 18d044b276b557046b9ddc3cf3667c60, type: 3}
       propertyPath: m_LocalPosition.x
       value: -5.9
@@ -1516,6 +1524,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 185388243}
     m_Modifications:
+    - target: {fileID: 2753131482711245257, guid: 18d044b276b557046b9ddc3cf3667c60, type: 3}
+      propertyPath: bounceEffectPrefab
+      value: 
+      objectReference: {fileID: 1136414568888676504, guid: 90a67764c77f5b043b402792d8f6993d, type: 3}
     - target: {fileID: 3895735929955098616, guid: 18d044b276b557046b9ddc3cf3667c60, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.92
@@ -1573,6 +1585,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 185388243}
     m_Modifications:
+    - target: {fileID: 2753131482711245257, guid: 18d044b276b557046b9ddc3cf3667c60, type: 3}
+      propertyPath: bounceEffectPrefab
+      value: 
+      objectReference: {fileID: 1136414568888676504, guid: 90a67764c77f5b043b402792d8f6993d, type: 3}
     - target: {fileID: 3895735929955098616, guid: 18d044b276b557046b9ddc3cf3667c60, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.6
@@ -1844,6 +1860,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 185388243}
     m_Modifications:
+    - target: {fileID: 2753131482711245257, guid: 18d044b276b557046b9ddc3cf3667c60, type: 3}
+      propertyPath: bounceEffectPrefab
+      value: 
+      objectReference: {fileID: 1136414568888676504, guid: 90a67764c77f5b043b402792d8f6993d, type: 3}
     - target: {fileID: 3895735929955098616, guid: 18d044b276b557046b9ddc3cf3667c60, type: 3}
       propertyPath: m_LocalPosition.x
       value: 11.617348
@@ -2378,6 +2398,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 185388243}
     m_Modifications:
+    - target: {fileID: 2753131482711245257, guid: 18d044b276b557046b9ddc3cf3667c60, type: 3}
+      propertyPath: bounceEffectPrefab
+      value: 
+      objectReference: {fileID: 1136414568888676504, guid: 90a67764c77f5b043b402792d8f6993d, type: 3}
     - target: {fileID: 3895735929955098616, guid: 18d044b276b557046b9ddc3cf3667c60, type: 3}
       propertyPath: m_LocalPosition.x
       value: 13.922377
@@ -2435,6 +2459,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 185388243}
     m_Modifications:
+    - target: {fileID: 2753131482711245257, guid: 18d044b276b557046b9ddc3cf3667c60, type: 3}
+      propertyPath: bounceEffectPrefab
+      value: 
+      objectReference: {fileID: 1136414568888676504, guid: 90a67764c77f5b043b402792d8f6993d, type: 3}
     - target: {fileID: 3895735929955098616, guid: 18d044b276b557046b9ddc3cf3667c60, type: 3}
       propertyPath: m_LocalPosition.x
       value: -6.32
@@ -3265,6 +3293,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 185388243}
     m_Modifications:
+    - target: {fileID: 2753131482711245257, guid: 18d044b276b557046b9ddc3cf3667c60, type: 3}
+      propertyPath: bounceEffectPrefab
+      value: 
+      objectReference: {fileID: 1136414568888676504, guid: 90a67764c77f5b043b402792d8f6993d, type: 3}
     - target: {fileID: 3895735929955098616, guid: 18d044b276b557046b9ddc3cf3667c60, type: 3}
       propertyPath: m_LocalPosition.x
       value: 13.41527
@@ -4559,6 +4591,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 185388243}
     m_Modifications:
+    - target: {fileID: 2753131482711245257, guid: 18d044b276b557046b9ddc3cf3667c60, type: 3}
+      propertyPath: bounceEffectPrefab
+      value: 
+      objectReference: {fileID: 1136414568888676504, guid: 90a67764c77f5b043b402792d8f6993d, type: 3}
     - target: {fileID: 3895735929955098616, guid: 18d044b276b557046b9ddc3cf3667c60, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.44
