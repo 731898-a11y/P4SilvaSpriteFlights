@@ -9,9 +9,13 @@ public class PlayerController : MonoBehaviour
     private float score = 0f;
 
     private float scoreMultiplier = 10f;
+    public GameObject borderParent;
     public GameObject boosterFlame;
     public float maxSpeed = 5f;
     public float thrustForce = 1f;
+
+    public InputAction moveForward;
+    public InputAction lookPosition;
 
     Rigidbody2D rb;
 
@@ -30,6 +34,8 @@ public class PlayerController : MonoBehaviour
         restartButton = uiDocument.rootVisualElement.Q<Button>("RestartButton");
         restartButton.style.display = DisplayStyle.None;
         restartButton.clicked += ReloadScene;
+        moveForward.Enable();
+        lookPosition.Enable();
     }
 
     // Update is called once per frame
@@ -40,10 +46,12 @@ public class PlayerController : MonoBehaviour
         Debug.Log("Score" + score);
         scoreText.text = "Score: " + score;
 
-        if (Mouse.current.leftButton.isPressed)
+
+
+        if (moveForward.IsPressed())
         {
             // Calculate mouse direcction
-            Vector3 mousePos = Camera.main.ScreenToWorldPoint(Mouse.current.position.value);
+            Vector3 mousePos = Camera.main.ScreenToWorldPoint(lookPosition.ReadValue<Vector2>());
             Vector2 direction = (mousePos - transform.position).normalized;
 
             // Move player in directon of mouse
@@ -73,6 +81,7 @@ public class PlayerController : MonoBehaviour
         Destroy(gameObject);
         Instantiate(explosionEffect, transform.position, transform.rotation);
         restartButton.style.display = DisplayStyle.Flex;
+        borderParent.SetActive(false);
     }
 
     void ReloadScene()
